@@ -2,11 +2,23 @@
 [![DOI](https://zenodo.org/badge/1450193286.svg)](https://doi.org/10.5281/zenodo.24060423)
 
 Free Python code and sample data from
-[AI Insights for Success](https://www.aiinsightsuccess.com/blank-2-1).
+[AI Insights for Success](https://www.aiinsightsuccess.com/solutions/new-product-sales-forecasting).
 This repository contains a beginner-friendly Jupyter notebook for product
 forecasting with choice-based conjoint analysis: it designs the experiment,
 fits the conjoint model, and predicts purchase probability for new product
 scenarios.
+
+## Web App (No Python Needed)
+
+The same method is available as a free web app that runs in the browser and
+adds the questionnaire, response collection, results and scenario forecasts:
+
+- **[Open the app](https://aiinsightsuccess.github.io/End-to-End-New-Product-Sales-Forecasting-Conjoint-Builder/)**
+- [See example results](https://aiinsightsuccess.github.io/End-to-End-New-Product-Sales-Forecasting-Conjoint-Builder/#example)
+- [Web app source code](https://github.com/AiInsightSuccess/End-to-End-New-Product-Sales-Forecasting-Conjoint-Builder)
+
+Use the app to run a study end to end; use this notebook to see and adapt the
+Python behind it.
 
 ## Get the Code
 
